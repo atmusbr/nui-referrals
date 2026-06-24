@@ -75,7 +75,9 @@ onMounted(() => {
           <div
             :class="[
               'absolute -top-[34.5rem] -left-[30rem] w-[60rem] h-[60rem] opacity-40',
-              theme.grayscale ? 'bg-shadow-circle-grayscale' : 'bg-shadow-circle',
+              theme.grayscale
+                ? 'bg-shadow-circle-grayscale'
+                : 'bg-shadow-circle',
             ]"
           ></div>
           <Logo
@@ -87,7 +89,9 @@ onMounted(() => {
           <div
             :class="[
               'absolute -top-[17.5rem] -left-[15.5rem] w-[60rem] h-[60rem] opacity-20',
-              theme.grayscale ? 'bg-shadow-circle-grayscale' : 'bg-shadow-circle',
+              theme.grayscale
+                ? 'bg-shadow-circle-grayscale'
+                : 'bg-shadow-circle',
             ]"
           ></div>
           <Logo
@@ -99,7 +103,9 @@ onMounted(() => {
           <div
             :class="[
               'absolute -bottom-[15rem] -right-[8.25rem] w-[46rem] h-[45rem] opacity-40',
-              theme.grayscale ? 'bg-shadow-circle-grayscale' : 'bg-shadow-circle',
+              theme.grayscale
+                ? 'bg-shadow-circle-grayscale'
+                : 'bg-shadow-circle',
             ]"
           ></div>
           <Logo
@@ -111,7 +117,9 @@ onMounted(() => {
           <div
             :class="[
               'absolute -bottom-[20.5rem] -right-[17.5rem] w-[60rem] h-[60rem] opacity-20',
-              theme.grayscale ? 'bg-shadow-circle-grayscale' : 'bg-shadow-circle',
+              theme.grayscale
+                ? 'bg-shadow-circle-grayscale'
+                : 'bg-shadow-circle',
             ]"
           ></div>
         </div>
@@ -119,10 +127,7 @@ onMounted(() => {
     </Transition>
 
     <Transition name="zoom">
-      <div
-        v-if="display"
-        class="relative z-20 w-[35rem] flex flex-col gap-8"
-      >
+      <div v-if="display" class="relative z-20 w-[35rem] flex flex-col gap-8">
         <h1
           :class="[
             'text-center font-bold text-5xl',
@@ -167,7 +172,9 @@ onMounted(() => {
                   type="text"
                   :class="[
                     'flex-1 h-6 pb-1 px-1 bg-transparent border-b-2 border-white/40 placeholder:text-white/50 transition-colors',
-                    theme.grayscale ? 'focus:border-white' : 'focus:border-main',
+                    theme.grayscale
+                      ? 'focus:border-white'
+                      : 'focus:border-main',
                   ]"
                   placeholder="Digite aqui..."
                   v-model="other"
@@ -177,10 +184,7 @@ onMounted(() => {
           </div>
           <Transition name="slide-down">
             <div
-              v-if="
-                errors.origin &&
-                !(origin && (origin !== 'Outro' || other))
-              "
+              v-if="errors.origin && !(origin && (origin !== 'Outro' || other))"
               class="text-red-500"
             >
               {{ errors.origin }}

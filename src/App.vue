@@ -8,7 +8,7 @@ import Logo from "@icons/Logo.vue";
 import Check from "@icons/Check.vue";
 
 // Asset de `public/` → referência pela base (dev: `/`, build: `./`).
-const avatar = `${import.meta.env.BASE_URL}images/avatar.png`;
+const avatar = `${import.meta.env.BASE_URL}images/avatar.webp`;
 
 const display = ref(false);
 const code = ref("");
